@@ -1,5 +1,7 @@
 ## Correcciones
 
+[Corrección Riesgos](http://www.mediafire.com/file/wgk2wgdyx8ad682/Riesgos%28Correcci%C3%B3n%29.pdf)
+
 [Corrección PGP](https://www.mediafire.com/?9ci2p1tawmldxx2)
 
                            --------------------
